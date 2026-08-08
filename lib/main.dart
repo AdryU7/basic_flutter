@@ -1,3 +1,4 @@
+import 'package:basic_flutter/components/button.dart';
 import 'package:basic_flutter/components/text.dart';
 import 'package:basic_flutter/components/textfield.dart';
 import 'package:basic_flutter/layouts/column.dart';
@@ -15,7 +16,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       home: Scaffold(
-        body: TextFieldExample(),
+        body: ButtonExample(),
       ),
     );
   }
