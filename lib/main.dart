@@ -15,10 +15,22 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       home: Scaffold(
+        appBar: AppBar(
+          title: Text("Mi bella app"),
+          backgroundColor: Colors.black,
+          foregroundColor: Colors.white,
+          actions: [
+            IconButton(onPressed: () {}, icon: Icon(Icons.person))
+          ],
+        ),
+        backgroundColor: Colors.amber,
         body: ImageExample(),
+        floatingActionButton: FloatingActionButton(onPressed: () {}),
       ),
     );
   }
 }
+// Scaffold = Esqueleto de una app, se puede definir un elemento, otro elemento,
+//            simplificando cada cosa en su sitio.
